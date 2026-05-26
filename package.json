@@ -47,7 +47,7 @@
     "syncpack": "^13.0.4",
     "tsup": "^8.5.1",
     "turbo": "^2.8.20",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "use-debounce": "^10.1.0"
   },
   "engines": {
